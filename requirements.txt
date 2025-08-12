@@ -1,0 +1,6 @@
+openai(for code)
+pyttsx3
+os
+webbrower
+speech_recogniton
+shutil
